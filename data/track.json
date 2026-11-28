@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T12:07:11.908Z",
+ "updated": "2026-11-28T19:56:11.759Z",
  "games": {
   "ssq": {
    "records": [
@@ -1574,13 +1574,57 @@
     "trainedOn": "2026136",
     "forIssue": "2026137",
     "basedOnIssue": "2026136",
-    "generatedAt": "2026-11-28T12:07:11.868Z"
+    "generatedAt": "2026-11-28T19:56:11.705Z"
    },
    "lastHash": "716a9671e7371202",
-   "updated": "2026-11-28T12:07:11.868Z"
+   "updated": "2026-11-28T19:56:11.705Z"
   },
   "dlt": {
    "records": [
+    {
+     "issue": "26136",
+     "date": "2026-11-28",
+     "pick": [
+      1,
+      5,
+      14,
+      33,
+      34
+     ],
+     "special": [
+      9,
+      4
+     ],
+     "alt": [
+      1,
+      5,
+      22,
+      30,
+      33
+     ],
+     "altSpecial": [
+      6,
+      9
+     ],
+     "actualMain": [
+      1,
+      12,
+      24,
+      28,
+      32
+     ],
+     "actualSpecial": [
+      1,
+      8
+     ],
+     "mainHit": 1,
+     "specialHit": 0,
+     "generatedAt": "2026-11-28T12:07:11.908Z",
+     "recordedAt": "2026-11-28T19:56:11.705Z",
+     "backfilled": false,
+     "prevHash": "6f7f3e1f124c8ea2",
+     "hash": "c431514a831b99c3"
+    },
     {
      "issue": "26135",
      "date": "2026-11-25",
@@ -3124,37 +3168,37 @@
    ],
    "pending": {
     "pick": [
-     1,
-     5,
-     14,
-     33,
-     34
+     2,
+     11,
+     19,
+     24,
+     32
     ],
     "special": [
-     9,
-     4
+     5,
+     12
     ],
     "alt": [
      1,
-     5,
-     22,
-     30,
-     33
+     2,
+     19,
+     24,
+     34
     ],
     "altSpecial": [
-     6,
+     2,
      9
     ],
     "votes": {},
     "models": 73,
     "clusters": 46,
-    "trainedOn": "26135",
-    "forIssue": "26136",
-    "basedOnIssue": "26135",
-    "generatedAt": "2026-11-28T12:07:11.908Z"
+    "trainedOn": "26136",
+    "forIssue": "26137",
+    "basedOnIssue": "26136",
+    "generatedAt": "2026-11-28T19:56:11.758Z"
    },
-   "lastHash": "6f7f3e1f124c8ea2",
-   "updated": "2026-11-28T12:07:11.908Z"
+   "lastHash": "c431514a831b99c3",
+   "updated": "2026-11-28T19:56:11.759Z"
   }
  }
 }
