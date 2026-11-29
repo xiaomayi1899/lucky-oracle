@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T16:54:06.289Z",
+ "updated": "2026-11-29T22:56:44.871Z",
  "perGame": true,
  "games": {
   "ssq": {
@@ -51,7 +51,7 @@
    "baseHit": 1.06,
    "trainHit": 1.35,
    "changed": 41,
-   "trainedAt": "2026-11-29T16:54:11.106Z",
+   "trainedAt": "2026-11-29T22:56:48.442Z",
    "basedOnIssue": "2026137",
    "window": 100,
    "specialPick": [
@@ -292,7 +292,7 @@
    "baseHit": 0.62,
    "trainHit": 0.96,
    "changed": 36,
-   "trainedAt": "2026-11-29T16:54:28.994Z",
+   "trainedAt": "2026-11-29T22:57:01.576Z",
    "basedOnIssue": "26136",
    "window": 100,
    "specialPick": [
