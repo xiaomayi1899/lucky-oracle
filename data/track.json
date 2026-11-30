@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T03:54:22.288Z",
+ "updated": "2026-11-30T14:42:06.895Z",
  "games": {
   "ssq": {
    "records": [
@@ -1618,13 +1618,57 @@
     "trainedOn": "2026137",
     "forIssue": "2026138",
     "basedOnIssue": "2026137",
-    "generatedAt": "2026-11-30T03:54:22.233Z"
+    "generatedAt": "2026-11-30T14:42:06.851Z"
    },
    "lastHash": "8cf6c0b9cac33300",
-   "updated": "2026-11-30T03:54:22.233Z"
+   "updated": "2026-11-30T14:42:06.851Z"
   },
   "dlt": {
    "records": [
+    {
+     "issue": "26137",
+     "date": "2026-11-30",
+     "pick": [
+      2,
+      11,
+      19,
+      24,
+      32
+     ],
+     "special": [
+      5,
+      12
+     ],
+     "alt": [
+      1,
+      2,
+      19,
+      24,
+      34
+     ],
+     "altSpecial": [
+      2,
+      9
+     ],
+     "actualMain": [
+      1,
+      6,
+      10,
+      17,
+      26
+     ],
+     "actualSpecial": [
+      2,
+      5
+     ],
+     "mainHit": 0,
+     "specialHit": 1,
+     "generatedAt": "2026-11-30T03:54:22.288Z",
+     "recordedAt": "2026-11-30T14:42:06.851Z",
+     "backfilled": false,
+     "prevHash": "c431514a831b99c3",
+     "hash": "e7e68a8280d7a220"
+    },
     {
      "issue": "26136",
      "date": "2026-11-28",
@@ -3212,37 +3256,37 @@
    ],
    "pending": {
     "pick": [
-     2,
-     11,
+     1,
      19,
+     21,
      24,
-     32
+     26
     ],
     "special": [
-     5,
-     12
+     9,
+     7
     ],
     "alt": [
      1,
-     2,
-     19,
+     10,
+     21,
      24,
      34
     ],
     "altSpecial": [
-     2,
+     7,
      9
     ],
     "votes": {},
     "models": 73,
     "clusters": 46,
-    "trainedOn": "26136",
-    "forIssue": "26137",
-    "basedOnIssue": "26136",
-    "generatedAt": "2026-11-30T03:54:22.288Z"
+    "trainedOn": "26137",
+    "forIssue": "26138",
+    "basedOnIssue": "26137",
+    "generatedAt": "2026-11-30T14:42:06.895Z"
    },
-   "lastHash": "c431514a831b99c3",
-   "updated": "2026-11-30T03:54:22.288Z"
+   "lastHash": "e7e68a8280d7a220",
+   "updated": "2026-11-30T14:42:06.895Z"
   }
  }
 }

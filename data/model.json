@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T03:53:50.643Z",
+ "updated": "2026-11-30T14:41:42.359Z",
  "perGame": true,
  "games": {
   "ssq": {
@@ -51,7 +51,7 @@
    "baseHit": 1.06,
    "trainHit": 1.35,
    "changed": 41,
-   "trainedAt": "2026-11-30T03:53:55.549Z",
+   "trainedAt": "2026-11-30T14:41:45.894Z",
    "basedOnIssue": "2026137",
    "window": 100,
    "specialPick": [
@@ -289,36 +289,36 @@
     "dlt_f_grey": 17.38
    },
    "trainN": 100,
-   "baseHit": 0.62,
-   "trainHit": 0.96,
+   "baseHit": 0.63,
+   "trainHit": 0.95,
    "changed": 36,
-   "trainedAt": "2026-11-30T03:54:13.239Z",
-   "basedOnIssue": "26136",
+   "trainedAt": "2026-11-30T14:41:59.952Z",
+   "basedOnIssue": "26137",
    "window": 100,
    "specialPick": [
-    5,
-    12
+    9,
+    7
    ],
    "specialChampion": {
-    "id": "cold",
-    "name": "遗漏最长（冷号回补）",
+    "id": "formula",
+    "name": "公式投票",
     "n": 100,
-    "any": 0.32,
+    "any": 0.33,
     "full": 0.01,
-    "score": 0.254
+    "score": 0.26099999999999995
    },
    "specialRanking": [
     {
-     "id": "cold",
-     "name": "遗漏最长（冷号回补）",
-     "n": 100,
-     "any": 0.32,
-     "full": 0.01,
-     "score": 0.254
-    },
-    {
      "id": "formula",
      "name": "公式投票",
+     "n": 100,
+     "any": 0.33,
+     "full": 0.01,
+     "score": 0.26099999999999995
+    },
+    {
+     "id": "cold",
+     "name": "遗漏最长（冷号回补）",
      "n": 100,
      "any": 0.32,
      "full": 0.01,
@@ -349,8 +349,8 @@
      "score": 0.16799999999999998
     }
    ],
-   "specialHit": 0.28,
-   "specialFull": 0.01,
+   "specialHit": 0.4,
+   "specialFull": 0.03,
    "specialBase": 0.318,
    "specialFullBase": 0.015,
    "history": [
@@ -444,6 +444,19 @@
      "mainChampionHit": 0.84,
      "specialChampion": "遗漏最长（冷号回补）",
      "specialChampionAny": 0.32
+    },
+    {
+     "issue": "26137",
+     "date": "2026-11-30",
+     "trainN": 100,
+     "baseHit": 0.63,
+     "trainHit": 0.95,
+     "changed": 36,
+     "trainedAt": "2026-11-30T14:41:59.951Z",
+     "mainChampion": "训练权重投票",
+     "mainChampionHit": 0.83,
+     "specialChampion": "公式投票",
+     "specialChampionAny": 0.33
     }
    ],
    "race": {
@@ -454,26 +467,26 @@
      "id": "__weights__",
      "name": "训练权重投票",
      "school": "ensemble",
-     "avg": 0.84
+     "avg": 0.83
     },
     "ranking": [
      {
       "id": "__weights__",
       "name": "训练权重投票",
       "school": "ensemble",
-      "avg": 0.84
+      "avg": 0.83
      },
      {
       "id": "dlt_f_grey",
       "name": "灰色预测 GM(1,1)",
       "school": "futures",
-      "avg": 0.83
+      "avg": 0.82
      },
      {
       "id": "dlt_g_pareto",
       "name": "帕累托组合",
       "school": "game",
-      "avg": 0.79
+      "avg": 0.8
      },
      {
       "id": "dlt_p_geom",
@@ -488,7 +501,7 @@
       "avg": 0.78
      }
     ],
-    "worst": 0.52
+    "worst": 0.54
    }
   }
  }
