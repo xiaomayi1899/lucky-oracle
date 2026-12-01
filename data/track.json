@@ -1,9 +1,53 @@
 {
  "version": 1,
- "updated": "2026-12-01T05:11:21.343Z",
+ "updated": "2026-12-01T23:55:16.489Z",
  "games": {
   "ssq": {
    "records": [
+    {
+     "issue": "2026138",
+     "date": "2026-12-01",
+     "pick": [
+      4,
+      13,
+      14,
+      22,
+      24,
+      32
+     ],
+     "special": [
+      1
+     ],
+     "alt": [
+      8,
+      9,
+      12,
+      13,
+      24,
+      32
+     ],
+     "altSpecial": [
+      2
+     ],
+     "actualMain": [
+      2,
+      14,
+      19,
+      21,
+      24,
+      27
+     ],
+     "actualSpecial": [
+      10
+     ],
+     "mainHit": 2,
+     "specialHit": 0,
+     "generatedAt": "2026-12-01T05:11:21.288Z",
+     "recordedAt": "2026-12-01T23:55:16.306Z",
+     "backfilled": false,
+     "prevHash": "8cf6c0b9cac33300",
+     "hash": "185b9968d0bf2ed6"
+    },
     {
      "issue": "2026137",
      "date": "2026-11-29",
@@ -1594,34 +1638,34 @@
      4,
      13,
      14,
-     22,
      24,
+     30,
      32
     ],
     "special": [
      1
     ],
     "alt": [
-     8,
-     9,
-     12,
+     2,
+     3,
      13,
-     24,
+     21,
+     30,
      32
     ],
     "altSpecial": [
-     2
+     8
     ],
     "votes": {},
     "models": 72,
     "clusters": 43,
-    "trainedOn": "2026137",
-    "forIssue": "2026138",
-    "basedOnIssue": "2026137",
-    "generatedAt": "2026-12-01T05:11:21.288Z"
+    "trainedOn": "2026138",
+    "forIssue": "2026139",
+    "basedOnIssue": "2026138",
+    "generatedAt": "2026-12-01T23:55:16.442Z"
    },
-   "lastHash": "8cf6c0b9cac33300",
-   "updated": "2026-12-01T05:11:21.289Z"
+   "lastHash": "185b9968d0bf2ed6",
+   "updated": "2026-12-01T23:55:16.442Z"
   },
   "dlt": {
    "records": [
@@ -3283,10 +3327,10 @@
     "trainedOn": "26137",
     "forIssue": "26138",
     "basedOnIssue": "26137",
-    "generatedAt": "2026-12-01T05:11:21.343Z"
+    "generatedAt": "2026-12-01T23:55:16.489Z"
    },
    "lastHash": "e7e68a8280d7a220",
-   "updated": "2026-12-01T05:11:21.343Z"
+   "updated": "2026-12-01T23:55:16.489Z"
   }
  }
 }
