@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T23:54:53.207Z",
+ "updated": "2026-12-02T18:59:07.749Z",
  "perGame": true,
  "games": {
   "ssq": {
@@ -44,7 +44,7 @@
    "baseHit": 1.06,
    "trainHit": 1.38,
    "changed": 34,
-   "trainedAt": "2026-12-01T23:54:56.762Z",
+   "trainedAt": "2026-12-02T18:59:10.151Z",
    "basedOnIssue": "2026138",
    "window": 100,
    "specialPick": [
@@ -295,15 +295,15 @@
     "dlt_f_grey": 17.38
    },
    "trainN": 100,
-   "baseHit": 0.63,
-   "trainHit": 0.95,
+   "baseHit": 0.64,
+   "trainHit": 0.96,
    "changed": 36,
-   "trainedAt": "2026-12-01T23:55:09.793Z",
-   "basedOnIssue": "26137",
+   "trainedAt": "2026-12-02T18:59:19.748Z",
+   "basedOnIssue": "26138",
    "window": 100,
    "specialPick": [
     9,
-    7
+    6
    ],
    "specialChampion": {
     "id": "formula",
@@ -342,9 +342,9 @@
      "id": "hot20",
      "name": "最近20期最高频",
      "n": 100,
-     "any": 0.26,
+     "any": 0.27,
      "full": 0,
-     "score": 0.182
+     "score": 0.18899999999999997
     },
     {
      "id": "hot50",
@@ -355,8 +355,8 @@
      "score": 0.16799999999999998
     }
    ],
-   "specialHit": 0.4,
-   "specialFull": 0.03,
+   "specialHit": 0.36,
+   "specialFull": 0.02,
    "specialBase": 0.318,
    "specialFullBase": 0.015,
    "history": [
@@ -463,6 +463,19 @@
      "mainChampionHit": 0.83,
      "specialChampion": "公式投票",
      "specialChampionAny": 0.33
+    },
+    {
+     "issue": "26138",
+     "date": "2026-12-02",
+     "trainN": 100,
+     "baseHit": 0.64,
+     "trainHit": 0.96,
+     "changed": 36,
+     "trainedAt": "2026-12-02T18:59:19.747Z",
+     "mainChampion": "训练权重投票",
+     "mainChampionHit": 0.84,
+     "specialChampion": "公式投票",
+     "specialChampionAny": 0.33
     }
    ],
    "race": {
@@ -473,20 +486,20 @@
      "id": "__weights__",
      "name": "训练权重投票",
      "school": "ensemble",
-     "avg": 0.83
+     "avg": 0.84
     },
     "ranking": [
      {
       "id": "__weights__",
       "name": "训练权重投票",
       "school": "ensemble",
-      "avg": 0.83
+      "avg": 0.84
      },
      {
       "id": "dlt_f_grey",
       "name": "灰色预测 GM(1,1)",
       "school": "futures",
-      "avg": 0.82
+      "avg": 0.83
      },
      {
       "id": "dlt_g_pareto",
@@ -498,16 +511,16 @@
       "id": "dlt_p_geom",
       "name": "几何回补",
       "school": "probability",
-      "avg": 0.78
+      "avg": 0.79
      },
      {
-      "id": "dlt_p_multi",
-      "name": "多项分布似然",
-      "school": "probability",
-      "avg": 0.78
+      "id": "dlt_psy_round",
+      "name": "整数偏好",
+      "school": "psychology",
+      "avg": 0.79
      }
     ],
-    "worst": 0.54
+    "worst": 0.55
    }
   }
  }

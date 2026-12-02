@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T23:55:16.489Z",
+ "updated": "2026-12-02T18:59:24.770Z",
  "games": {
   "ssq": {
    "records": [
@@ -1662,13 +1662,57 @@
     "trainedOn": "2026138",
     "forIssue": "2026139",
     "basedOnIssue": "2026138",
-    "generatedAt": "2026-12-01T23:55:16.442Z"
+    "generatedAt": "2026-12-02T18:59:24.732Z"
    },
    "lastHash": "185b9968d0bf2ed6",
-   "updated": "2026-12-01T23:55:16.442Z"
+   "updated": "2026-12-02T18:59:24.732Z"
   },
   "dlt": {
    "records": [
+    {
+     "issue": "26138",
+     "date": "2026-12-02",
+     "pick": [
+      1,
+      19,
+      21,
+      24,
+      26
+     ],
+     "special": [
+      9,
+      7
+     ],
+     "alt": [
+      1,
+      10,
+      21,
+      24,
+      34
+     ],
+     "altSpecial": [
+      7,
+      9
+     ],
+     "actualMain": [
+      5,
+      6,
+      8,
+      17,
+      19
+     ],
+     "actualSpecial": [
+      6,
+      8
+     ],
+     "mainHit": 1,
+     "specialHit": 0,
+     "generatedAt": "2026-12-01T23:55:16.489Z",
+     "recordedAt": "2026-12-02T18:59:24.732Z",
+     "backfilled": false,
+     "prevHash": "e7e68a8280d7a220",
+     "hash": "f25b733bd3a79ba2"
+    },
     {
      "issue": "26137",
      "date": "2026-11-30",
@@ -3301,36 +3345,36 @@
    "pending": {
     "pick": [
      1,
-     19,
+     13,
+     17,
      21,
-     24,
-     26
+     34
     ],
     "special": [
      9,
-     7
+     6
     ],
     "alt": [
      1,
-     10,
+     13,
+     19,
      21,
-     24,
-     34
+     22
     ],
     "altSpecial": [
-     7,
+     8,
      9
     ],
     "votes": {},
     "models": 73,
     "clusters": 46,
-    "trainedOn": "26137",
-    "forIssue": "26138",
-    "basedOnIssue": "26137",
-    "generatedAt": "2026-12-01T23:55:16.489Z"
+    "trainedOn": "26138",
+    "forIssue": "26139",
+    "basedOnIssue": "26138",
+    "generatedAt": "2026-12-02T18:59:24.770Z"
    },
-   "lastHash": "e7e68a8280d7a220",
-   "updated": "2026-12-01T23:55:16.489Z"
+   "lastHash": "f25b733bd3a79ba2",
+   "updated": "2026-12-02T18:59:24.770Z"
   }
  }
 }
